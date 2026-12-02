@@ -1,0 +1,44 @@
+# ESP-IDF build outputs
+build/
+build-*/
+*.obj
+*.o
+*.a
+*.elf
+*.map
+*.lst
+*.pdb
+*.ilk
+*.dSYM/
+
+# ESP-IDF generated config (sdkconfig.defaults is tracked)
+sdkconfig
+sdkconfig.old
+sdkconfig.orig
+sdkconfig.*.old
+
+# ESP-IDF managed components
+managed_components/
+.idf_component_manager/
+dependencies.lock
+
+# Host-side unit tests
+host_test/out/
+*.exe
+
+# IDE / local machine settings
+.vscode/settings.json
+.vscode/.browse.*
+.vscode/*.log
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs / temp / Python cache
+*.log
+logs/
+tmp/
+temp/
+__pycache__/
+*.pyc
